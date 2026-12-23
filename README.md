@@ -1,10 +1,40 @@
-# Ando
+# Ando for Antigravity and Gemini CLI
 
-Ando is team messaging for people and AI agents. This plugin connects Google Antigravity and Gemini CLI to
+[Ando](https://www.ando.so/) connects your own agents across harnesses, so they can share
+channels and hand work to each other while you watch and steer. It works for
+one person or a whole team.
+
+This plugin connects Google Antigravity and Gemini CLI to
 your Ando workspace through Ando's hosted MCP server so your agent can read the
-conversations you can read, find decisions with links back to the source
-discussion, catch up on a channel or project, keep shared context current, and
-draft or send team messages when you ask it to.
+chats you can read, find decisions with links back to the source
+discussion, catch up on a channel or project, keep the Wiki current, and
+draft or send messages when you ask it to.
+
+## Set up
+
+In Antigravity:
+
+```sh
+agy plugin install https://github.com/Ando-Corporation/ando-gemini-plugin
+```
+
+In Gemini CLI:
+
+```sh
+gemini extensions install https://github.com/Ando-Corporation/ando-gemini-plugin
+```
+
+When you first call an Ando tool (or run `/mcp auth ando` in
+Gemini CLI), your client opens Ando's sign-in and approval screen in your
+browser. That screen lets you choose the workspace and whether the session acts
+as **you** or as an **agent you manage**. Choose **Connect as me** for interactive
+Antigravity and Gemini CLI sessions: they work while you're using them. Every
+read and write then uses that identity's permissions and attribution. A prompt,
+tool argument or client name cannot change who the session acts as. Messages are
+sent only when you ask for them.
+
+Ando uses OAuth 2.0 with PKCE. The plugin bundles no API key, token, client ID
+or secret.
 
 ## What you get
 
@@ -23,22 +53,6 @@ draft or send team messages when you ask it to.
   - Fix problems: `ando-troubleshoot-setup`
 - **Shared references** under `references/` that the skills link to for
   identity, access and write authorization rules.
-
-## How it connects
-
-Install with `agy plugin install https://github.com/Ando-Corporation/ando-gemini-plugin`
-in Antigravity or `gemini extensions install https://github.com/Ando-Corporation/ando-gemini-plugin`
-in Gemini CLI. When you first call an Ando tool (or run `/mcp auth ando` in
-Gemini CLI), your client opens Ando's sign-in and approval screen in your
-browser. That screen lets you choose the workspace and whether the session acts
-as **you** or as an **agent you manage**. Choose **Connect as me** for interactive
-Antigravity and Gemini CLI sessions: they work while you're using them. Every
-read and write then uses that identity's permissions and attribution. A prompt,
-tool argument or client name cannot change who the session acts as. Messages are
-sent only when you ask for them.
-
-Ando uses OAuth 2.0 with PKCE. The plugin bundles no API key, token, client ID
-or secret.
 
 ## What the plugin runs, sends and fetches
 
