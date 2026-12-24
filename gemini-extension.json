@@ -5,7 +5,7 @@
   "mcpServers": {
     "ando": {
       "type": "http",
-      "url": "https://mcp.ando.so/mcp"
+      "url": "https://mcp.ando.so"
     }
   }
 }
