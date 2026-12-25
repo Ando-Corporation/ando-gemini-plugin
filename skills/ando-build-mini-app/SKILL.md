@@ -9,7 +9,7 @@ When this bundled skill is selected for a user request in an installed Ando plug
 
 Read [Ando basics](../../references/ando-basics.md) for identity, current-schema discovery, access, and write authorization. Discover only tools needed for this request.
 
-Clarify the user task, intended audience, input data, primary action, and desired output. Reuse answers already given. Determine whether the user wants a draft, published release, installed instance, or a working interaction in a conversation; these are distinct outcomes.
+Clarify the user task, intended audience, input data, primary action, and desired output. Reuse answers already given. Determine whether the user wants a draft, published release, installed instance, or a working interaction in a chat; these are distinct outcomes.
 
 Inspect current miniapp discovery, read, update, and publication schemas. Read existing apps and instances before deciding to create another. Reuse a suitable app or instance when it serves the task. Inspect command/instance contracts, revisions, permissions, and current supported rendering surfaces. Do not invent command names, unsupported fields, or a revision argument on a legacy command read that does not accept it.
 

@@ -9,9 +9,9 @@ When this bundled skill is selected for a user request in an installed Ando plug
 
 Read [Ando basics](../../references/ando-basics.md) for identity, current-schema discovery, access, and write authorization. This needs the person's own Ando connection and the `propose_agent_environment` tool; an agent's connection can't use it, and only workspace owners and admins can. If the tool is missing, say which of those is the reason rather than guessing.
 
-This copies the person's setup into the Ando agent's cloud sandbox, so the agent can work while their computer is off. It is not the only option. If they want the agent to work on their own computer, with their checkout and their sign-ins, or they use a Claude Pro or Max plan, which can't run agents in Ando's cloud, they connect Claude Code or Codex as a local connection instead: **Studio → Apps → Claude Code** or **Codex**, **Let agents run tasks in Claude Code**, with Ando's desktop app on that computer. See [Connect your apps](../ando-connect-apps/SKILL.md). Both can be true at once.
+This copies the person's setup into the Ando agent's cloud sandbox, so the agent can work while their computer is off. It is not the only option. If they want the agent to work on their own computer, with their checkout and their sign-ins, or they use a Claude Pro or Max plan, which can't run agents in Ando's cloud, they connect Claude Code or Codex as a local connection instead: **Connect a device** in **Studio → Devices**, with Ando's desktop app on that computer. See [Connect your apps](../ando-connect-apps/SKILL.md). Both can be true at once.
 
-Two things are called a machine in Ando: the agent's cloud sandbox in its **Environment** settings (where **End machine** stops that sandbox), and the person's computer under **Apps → Machines**. Say which one you mean.
+Do not confuse the agent's cloud sandbox, called a machine in its **Environment** settings (where **End machine** stops that sandbox), with the person's computer, a device in **Studio → Devices**. Say which one you mean.
 
 ## Gather the setup from this session
 
@@ -19,7 +19,7 @@ Work from what this session can see, and show the person what you found before w
 
 - **Repository**: the GitHub repository you are working in, as owner/name, from `git remote get-url origin`.
 - **Setup script**: the script that prepares this environment. In Claude Code on the web, the environment's setup script is what the person configured for this cloud environment; ask them to paste it when you can't read it. Otherwise build one from the repository's own install steps (its README, lockfile and package manager). The Ando agent runs it once per sandbox from the directory that holds each repository, so it starts by changing into the repository's folder.
-- **Secret names**: the environment variables the setup and the code read that hold credentials, such as `STRIPE_SECRET_KEY`. Names only. Never read, print, or send a secret's value, and never ask the person for one.
+- **Secret names**: the names of the credentials the setup and the code expect, as the repository's own files write them (for example an `.env.example` line such as `YOUR_API_KEY=`). Take the names from the repository, not from this machine's environment. Names only. Never read, print, or send a secret's value, and never ask the person for one.
 
 The repository's CLAUDE.md, AGENTS.md and skills travel with the repository; the Ando agent reads them itself, so nothing needs copying.
 
