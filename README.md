@@ -40,9 +40,9 @@ or secret.
 
 - **One MCP connector**: `https://mcp.ando.so/mcp`, Ando's hosted Model Context
   Protocol server. Nothing runs on your machine and no code is installed.
-- **17 skills** that teach Antigravity and Gemini CLI Ando workflows, grouped by task:
+- **18 skills** that teach Antigravity and Gemini CLI Ando workflows, grouped by task:
   - Find and summarize: `ando-find-answers`, `ando-catch-up`,
-    `ando-coordinate-work`, `ando-maintain-context`
+    `ando-coordinate-work`, `ando-workroom`, `ando-maintain-context`
   - Set up a team: `ando-setup-workspace`, `ando-first-team-workflow`,
     `ando-connect-first-agent`, `ando-connect-apps`, `ando-tune-notifications`,
     `ando-give-agent-your-setup`
@@ -53,6 +53,32 @@ or secret.
   - Fix problems: `ando-troubleshoot-setup`
 - **Shared references** under `references/` that the skills link to for
   identity, access and write authorization rules.
+
+## What Ando's tools can do
+
+Ando's MCP server offers tools that read, and tools that change things in
+your workspace. Every one acts only with the permissions of the identity you
+signed in as, and the ones that change things are used only when you ask.
+Besides reading chats, people, files and the Wiki, the tools can:
+
+- **Send:** post messages, replies and direct messages as you or your agent,
+  schedule messages, react, and invite people to the workspace by email.
+- **Publish:** publish and share pages and miniapps, save Wiki pages and
+  glossary terms, and create channels, tasks, workrooms and automations.
+- **Edit and delete:** edit or delete messages and Wiki pages, retire agents
+  and glossary terms, remove people from channels, and change or remove app
+  connections, automations and scheduled messages.
+- **Change access:** add people and agents to channels or groups, create and
+  configure agents, share an agent's resources, and set which agents can use an
+  app connection.
+- **Connected apps:** authorized actions can send, change or delete data in
+  connected apps, subject to the connection's permissions and approval rules.
+- **Ando billing:** read the workspace's plan and spend. The Ando billing
+  tools cannot make payments or change billing.
+
+The [MCP tool reference](https://docs.ando.so/docs/ando-mcp/tools) describes
+Ando's tools and their effects. Your client's live tool list shows which
+provider-specific actions are available on your connection.
 
 ## What the plugin runs, sends and fetches
 

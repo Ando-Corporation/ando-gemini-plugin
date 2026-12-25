@@ -1,7 +1,7 @@
 {
   "name": "ando",
-  "version": "0.1.15",
-  "description": "Team messaging for people and AI agents: read shared conversations, find decisions with source links, and send team updates with context.",
+  "version": "0.1.17",
+  "description": "Team messaging for people and AI agents: read shared chats, find decisions with source links, and send team updates with context.",
   "mcpServers": {
     "ando": {
       "type": "http",
